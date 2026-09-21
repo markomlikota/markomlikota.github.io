@@ -42,7 +42,7 @@ permalink: /research/
 ## Working Papers
 
 
-<div> Dynamic Innovation Transmission Through Networks: Theory, Large $T$-Inference, and the Role of Input-Output Conversion in Business Cycles </div>
+<div> Dynamic Innovation Transmission Through Networks: Theory, Large $T$-Inference, and Business Cycles by Lagged Input-Output Conversion </div>
 <div> <pptt> Mlikota, M. (2026) </pptt> </div>
 [[WP arXiv]][P009-arXiv] 
 
