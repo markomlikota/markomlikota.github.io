@@ -30,25 +30,25 @@ permalink: /research/
 <div> Modeling Product-Level Inflation Dynamics Along Supply Chains </div>
 <div> <pptt> Mlikota, M., Zhang, X. </pptt> </div>
 
+<!-- 
 <div style="height: 12px;"></div>
 
 <div> Sequential ABCs to Estimate Nonlinear DSGEs </div>
 <div> <pptt> Mlikota, M., Scheidegger, S., Schorfheide, F. </pptt> </div>
-
+-->
 
 
 <br>
 
 ## Working Papers
 
+<div> Sequential ABCs to Estimate Nonlinear DSGEs </div>
+<div> <pptt> Mlikota, M., Scheidegger, S., Schorfheide, F. (2026) </pptt> </div>
+[[WP arXiv]][P013-arXiv] 
 
-<div> Dynamic Innovation Transmission Through Networks: Theory, Large $T$-Inference, and Business Cycles by Lagged Input-Output Conversion </div>
+<div> Factors as Transmission Patterns </div>
 <div> <pptt> Mlikota, M. (2026) </pptt> </div>
-[[WP arXiv]][P009-arXiv] 
-
-<div> Parameter Identification and Inference in Discretely Sampled or Temporally Aggregated Autoregressions </div>
-<div> <pptt> Mlikota, M. (2026) </pptt> </div>
-[[WP arXiv]][P017-arXiv] 
+[[WP arXiv]][P009b-arXiv] 
 
 <div> Origins and Nature of Macroeconomic Instability in Vector Autoregressions </div>
 <div> <pptt> Amir-Ahmadi, P., Mlikota, M., Stevanović, D. (2025) </pptt> </div>
@@ -57,6 +57,14 @@ permalink: /research/
 <div> How Does a Dominant Currency Replace Another? Evidence from European Trade </div>
 <div> <pptt> Mehl, A., Mlikota, M., Ritto, J., van Robays, I. (2023) </pptt> </div>
 [[WP CEPR (major revision ongoing)]][P007-CEPR]
+
+<div> Dynamic Innovation Transmission Through Networks: Theory, Large $T$-Inference, and Business Cycles by Lagged Input-Output Conversion </div>
+<div> <pptt> Mlikota, M. (2026) </pptt> </div>
+[[WP arXiv]][P009-arXiv] 
+
+<div> Identifying the Latent Frequency of Autoregressive Dynamics </div>
+<div> <pptt> Mlikota, M. (2026) </pptt> </div>
+[[WP arXiv]][P017-arXiv] 
 
 
 
@@ -96,6 +104,8 @@ permalink: /research/
 
 [P007-CEPR]: https://cepr.org/publications/dp18264
 [P009-arXiv]: https://arxiv.org/abs/2211.13610
+[P009b-arXiv]: https://arxiv.org/abs/2612.03805
+[P013-arXiv]: https://arxiv.org/abs/2612.40644
 [P014-arXiv]: https://arxiv.org/abs/2512.20152
 [P017-arXiv]: https://arxiv.org/abs/2608.13224
 

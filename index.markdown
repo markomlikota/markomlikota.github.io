@@ -41,8 +41,14 @@ In 2022 and 2024-2025, I also held consulting positions at the European Central 
 
 
 My research interests are in time series econometrics and macroeconomics; 
-I develop econometric methods and apply them to empirically relevant questions while maintaining -- typically -- a tight link to macroeconomic theory.
-I am particularly drawn to the relation between networks and dynamics.
+I develop econometric methods and apply them to empirically relevant questions,
+while maintaining a tight link to macroeconomic theory.
+I am particularly interested in
+(i) the relation between networks and dynamics,
+(ii) the frequency at which economic phenomena unfold,
+(iii) non-linear and (apparently) time-varying dynamics,
+and (iv) the estimation of structural macroeconomic (DSGE) models.
+
 
 [[CV]](FilesToAdd/CV_MM_EN.pdf) 
 [[Research Statement]](FilesToAdd/2602_MM_ResearchStatement.pdf)

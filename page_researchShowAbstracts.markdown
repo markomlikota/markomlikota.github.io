@@ -31,11 +31,12 @@ permalink: /researchShowAbstracts/
 <div> Modeling Product-Level Inflation Dynamics Along Supply Chains </div>
 <div> <pptt> Mlikota, M., Zhang, X. </pptt> </div>
 
+<!-- 
 <div style="height: 12px;"></div>
 
 <div> Sequential ABCs to Estimate Nonlinear DSGEs </div>
 <div> <pptt> Mlikota, M., Scheidegger, S., Schorfheide, F. </pptt> </div>
-
+-->
 
 
 
@@ -44,39 +45,30 @@ permalink: /researchShowAbstracts/
 ## Working Papers
 
 
-<div> Dynamic Innovation Transmission Through Networks: Theory, Large $T$-Inference, and Business Cycles by Lagged Input-Output Conversion </div>
-<div> <pptt> Mlikota, M. (2026) </pptt> </div>
-[[WP arXiv]][P009-arXiv] 
+
+<div> Sequential ABCs to Estimate Nonlinear DSGEs </div>
+<div> <pptt> Mlikota, M., Scheidegger, S., Schorfheide, F. (2026) </pptt> </div>
+[[WP arXiv]][P013-arXiv] 
 <abstr>
-  I develop an econometric framework 
-	that rationalizes the dynamics of a cross-sectional variable by lagged transmissions of innovations along bilateral links between units.
-	While nesting the Spatial Autoregression and Spatial Error Model as limits and producing equivalent impulse-responses in the long run,
-	the Network-Vector-Autoregression (NVAR) I propose can accommodate general transmission patterns over time and yields "networked" transition dynamics distinct from those implied by autocorrelated innovations.
-	I discuss large $T$-inference conditional on a network.
-	I then estimate an NVAR for US sectoral output, as derived under a Real Business Cycle economy with lagged input-output conversion. 
-	Under the preferred specification, lagged transmissions of productivity shocks along supply chains account for 85% of the persistence in aggregate output growth
-	and reduce shock-variances relative to an economy with contemporaneous input-output conversion by 73% on average across sectors.  
+  The estimation of nonlinear dynamic stochastic general equilibrium (DSGE) models poses two computational challenges: the model has to be solved for many parameter values, and the likelihood function has to be approximated with a nonlinear filter. Each challenge has been circumvented individually, and we combine the two ideas in a Bayesian procedure. We embed approximate Bayesian computation (ABC), which only requires simulating the model and comparing simulated to observed sample statistics, into a sequential Monte Carlo algorithm that lowers the kernel bandwidth adaptively and stops before the approximation of the ABC likelihood becomes unstable. The model is solved once with a neural network surrogate that covers the entire prior support. We illustrate the method with an irreversible investment model.
 </abstr>
 
 <br>
 
-<div> Parameter Identification and Inference in Discretely Sampled or Temporally Aggregated Autoregressions </div>
+
+
+
+
+
+
+<div> Factors as Transmission Patterns </div>
 <div> <pptt> Mlikota, M. (2026) </pptt> </div>
-[[WP arXiv]][P017-arXiv] 
+[[WP arXiv]][P009b-arXiv] 
 <abstr>
-  I consider an AR($p$) process that is observed every $q$ periods, either as a snapshot (stock variable) or as a sum over the sampling interval (flow variable).
-	I first characterize the resulting ARMA process followed by observables.
-	Under fairly mild assumptions, 
-	I then derive the identified set for general lag lengths $p \in \mathbb{N}$ and sampling frequencies $q \in \mathbb{N}$, 
-	I bound its cardinality,
-	and I provide an algorithm to compute all candidate points and determine their membership in the identified set.
-	My exact but implicit characterization supports the following conjecture that I prove in some settings and verify numerically more broadly:
-	(i) the error term-variance is point-identified, 
-	(ii) under temporal aggregation, the autoregressive parameters are point-identified, 
-	and (iii) under discrete sampling they are point-identified for odd $q$ and identified up to alternating sign for even $q$.
-	My analysis supplements existing inference results that show consistency and asymptotic Normality of the Gaussian Maximum Likelihood estimator conditional on point-identification.
-	Holding the number of observations fixed, I show that its precision does not necessarily decrease with $q$.
+  I analyze the determinants of factor strength in cross-sectional processes by assuming that bilateral links between units transmit shocks among them. This leads to a factor model whose factors represent linearly independent transmission patterns -- columns of the network adjacency matrix -- and whose screeplot mirrors the network's singular-value profile. Strong factors correspond to hubs or chained transmissions. Sparse factors are due to locally influential units. Under lagged transmission, we can infer factors regardless of their strength by estimating the (small) set of bilateral links relevant for dynamics, even without using any network data. Applications to monthly output dynamics across US sectors and OECD countries yield estimated links with statistically significant relationships to empirical links. 
 </abstr>
+
+
 
 <br>
 
@@ -99,6 +91,34 @@ permalink: /researchShowAbstracts/
 	To account for non-stationary dynamics, we approximate the equilibrium conditions around the previous period's equilibrium, which results in a dynamic, conditionally linear and high-dimensional state space model that links latent prices, quantities and currency shares across trade flows.
 	Using observed trade, export price indices and invoicing currency shares across countries, the framework enables us to decompose the observed rise in euro invoicing into contributions from trade integration, reduced exchange-rate risk, and their propagation through the regional trade network. 
 	Results based on a previous specification suggest that trade integration explains almost 40\% of the rise in euro invoicing from 1999 to 2019, whereas the impact of greater exchange rate stability against the euro is insignificant.
+</abstr>
+
+<br>
+
+
+
+
+<div> Dynamic Innovation Transmission Through Networks: Theory, Large $T$-Inference, and Business Cycles by Lagged Input-Output Conversion </div>
+<div> <pptt> Mlikota, M. (2026) </pptt> </div>
+[[WP arXiv]][P009-arXiv] 
+<abstr>
+  I develop an econometric framework 
+	that rationalizes the dynamics of a cross-sectional variable by lagged transmissions of innovations along bilateral links between units.
+	While nesting the Spatial Autoregression and Spatial Error Model as limits and producing equivalent impulse-responses in the long run,
+	the Network-Vector-Autoregression (NVAR) I propose can accommodate general transmission patterns over time and yields "networked" transition dynamics distinct from those implied by autocorrelated innovations.
+	I discuss large $T$-inference conditional on a network.
+	I then estimate an NVAR for US sectoral output, as derived under a Real Business Cycle economy with lagged input-output conversion. 
+	Under the preferred specification, lagged transmissions of productivity shocks along supply chains account for 85% of the persistence in aggregate output growth
+	and reduce shock-variances relative to an economy with contemporaneous input-output conversion by 73% on average across sectors.  
+</abstr>
+
+<br>
+
+<div> Identifying the Latent Frequency of Autoregressive Dynamics </div>
+<div> <pptt> Mlikota, M. (2026) </pptt> </div>
+[[WP arXiv]][P017-arXiv] 
+<abstr>
+  An economic process may evolve at a higher frequency than the one at which it is observed, and ignoring the frequency mismatch can lead to an overestimation of its persistence. I study an AR(p) that is observed every few periods, either as a snapshot (stock) or as a sum over the sampling interval (flow). Using a novel representation of the observed dynamics, I derive the identified set of its parameters and latent frequency under mild assumptions, and I show that the latter is generically point-identified from low-frequency data alone. In my application to real exchange rates, accounting for the frequency mismatch reveals humps in impulse-responses as artefacts of temporal aggregation.
 </abstr>
 
 
@@ -139,6 +159,8 @@ permalink: /researchShowAbstracts/
 
 [P007-CEPR]: https://cepr.org/publications/dp18264
 [P009-arXiv]: https://arxiv.org/abs/2211.13610
+[P009b-arXiv]: https://arxiv.org/abs/2612.03805
+[P013-arXiv]: https://arxiv.org/abs/2612.40644
 [P014-arXiv]: https://arxiv.org/abs/2512.20152
 [P017-arXiv]: https://arxiv.org/abs/2608.13224
 

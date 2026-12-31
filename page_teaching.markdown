@@ -66,31 +66,31 @@ permalink: /teaching/
 <div class="tooltip"> Econometrics I  <br>
 <div> <pptt> Geneva Graduate Institute (Economics Master program, core course), Fall '24, '25 </pptt> </div>
 </div>
-[[Most Recent Syllabus]](FilesToAdd/TeachDoc_EI035_Fall2025.pdf)
+[[Recent Syllabus]](FilesToAdd/TeachDoc_EI035_Fall2025.pdf)
 <br>
 
 <div class="tooltip"> Econometrics II  <br>
 <div> <pptt> Geneva Graduate Institute (Economics Master program, core course), Spring '24, '25, '26, '27 </pptt> </div>
 </div>
-[[Most Recent Syllabus]](FilesToAdd/TeachDoc_EI062_Spring2026.pdf)
+[[Recent Syllabus]](FilesToAdd/TeachDoc_EI062_Spring2026.pdf)
 <br>
 
 <div class="tooltip"> Topics in Econometrics  <br>
 <div> <pptt> Geneva Graduate Institute (Economics Ph.D.- & Master-programs, elective course), Fall '23, '24, '25, '26 </pptt> </div>
 </div>
-[[Most Recent Syllabus]](FilesToAdd/TeachDoc_EI137_Fall2026.pdf)
+[[Recent Syllabus]](FilesToAdd/TeachDoc_EI137_Fall2026.pdf)
 <br>
 
 <div class="tooltip"> Advanced Quantitative Methods  <br>
 <div> <pptt> Geneva Graduate Institute (Interdisciplinary Master program, elective course), Spring '25, '26, '27 </pptt> </div>
 </div>
-[[Most Recent Syllabus]](FilesToAdd/TeachDoc_MINT009_Spring2026.pdf)
+[[Recent Syllabus]](FilesToAdd/TeachDoc_MINT009_Spring2026.pdf)
 <br>
 
 <div class="tooltip"> Time Series & Panel Data Econometrics  <br> </div>
 <div> <pptt> University of Pennsylvania (Economics Ph.D. program, core course), Spring `20, `21, `22, `23 </pptt> </div>
 <jjj> Teaching Assistance for Francis X. Diebold, Wayne Yuan Gao & Frank Schorfheide </jjj>
-[[Most Recent Course Description]](FilesToAdd/TeachDoc_ECON7310_UPenn_Spring2023.png) [[Most Recent Syllabus]](FilesToAdd/TeachDoc_2023a_econ7310_schorfheide.pdf)
+[[Course Description (2023)]](FilesToAdd/TeachDoc_ECON7310_UPenn_Spring2023.png) [[Syllabus (2023)]](FilesToAdd/TeachDoc_2023a_econ7310_schorfheide.pdf)
 <br>
 
 <div class="tooltip"> Econometric Data Science  <br> </div>
